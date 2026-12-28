@@ -1,0 +1,5 @@
+export { ACTIONS, type Action, DEFAULT_MESSAGE, DEFAULT_UNCHECKED_MESSAGE, STATUSES, type Status, VERSION, } from './constants.ts';
+export type { EmailListHooks, FieldValidateArgs, ListResolveInputArgs, ListValidateArgs } from './keystone.ts';
+export type { CheckOptions, ListHookOptions, Log } from './policy.ts';
+/** One instance per server process: the field and the list hooks share its answer cache. */
+export declare const emailField: (config?: Parameters<typeof import("../types/keystone-core-fields").text>[0], options?: import("./policy.ts").CheckOptions) => ReturnType<typeof import("../types/keystone-core-fields").text>, emailValidationHooks: <Hooks = import("./keystone.ts").EmailListHooks>(options?: import("./policy.ts").ListHookOptions, own?: object) => Hooks, emailStatusField: (config?: import("./keystone.ts").StatusFieldConfig) => import("../types/keystone-core-fields").FieldTypeFunc, emailActionField: (config?: import("./keystone.ts").StatusFieldConfig) => import("../types/keystone-core-fields").FieldTypeFunc;
