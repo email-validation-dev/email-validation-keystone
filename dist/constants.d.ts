@@ -1,5 +1,5 @@
-export declare const VERSION = "1.1.4";
-export declare const USER_AGENT = "email-validation-keystone/1.1.4";
+export declare const VERSION = "1.1.5";
+export declare const USER_AGENT = "email-validation-keystone/1.1.5";
 /** Our two API hosts (same keys and credits). The key goes to these two origins and nowhere else. */
 export declare const HOSTS: {
     readonly us: 'https://api.email-validation.org';

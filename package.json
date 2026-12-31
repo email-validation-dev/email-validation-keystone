@@ -1,11 +1,11 @@
 {
   "name": "@email-validation/keystone",
-  "version": "1.1.4",
+  "version": "1.1.5",
   "description": "Keystone 6: checks the email addresses saved into a text field or a User list with email-validation.org, in validate hooks on the server; refuses invalid and disposable addresses or labels a status field.",
   "type": "module",
   "license": "MIT",
   "author": "Email Validation LLC <support@email-validation.org>",
-  "homepage": "https://email-validation.org/",
+  "homepage": "https://email-validation.org/docs/guides/keystone/",
   "keywords": [
     "keystone",
     "keystonejs",

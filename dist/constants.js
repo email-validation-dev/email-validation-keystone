@@ -1,5 +1,5 @@
 // The API facts this integration needs. Nothing here is a secret.
-export const VERSION = '1.1.4';
+export const VERSION = '1.1.5';
 export const USER_AGENT = `email-validation-keystone/${VERSION}`;
 /** Our two API hosts (same keys and credits). The key goes to these two origins and nowhere else. */
 export const HOSTS = {
